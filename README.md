@@ -6,17 +6,17 @@
 
 **👩🏻‍💻 Sobre mí**
 
-- 🎓 Estudiante de Administración de Sistemas Informáticos en Red
-- 🗄️ Especial interés en Bases de datos, SQL y Big Data
-- 🖥️ Conocimientos de administración de sistemas y desarrollo web 
-- 🚀 Desarrollando proyectos personales para ampliar mis conocimientos
-- 🦈 Interesada en la tecnología y la naturaleza
+- 🎓 Estudiante de Administración de Sistemas Informáticos en Red.
+- 🗄️ Especial interés en bases de datos, SQL y Big Data.
+- 🖥️ Conocimientos de administración de sistemas, redes y desarrollo web.
+- 🚀 Desarrollando proyectos personales para ampliar mis conocimientos.
+- 🦈 Interesada en la tecnología y la naturaleza.
 
 ---
 
 **🛠️ Tecnologías y herramientas**
 
-- 💻 **Sistemas:** Windows · PowerShell · Windows Server · Active Directory | Linux · Bash | Docker · VirtualBox
+- 💻 **Sistemas:** Windows · PowerShell · Windows Server · Active Directory · Linux · Bash · Docker · VirtualBox
 - 🗄️ **Bases de datos:** MySQL · SQL · HeidiSQL
 - 🌍 **Redes y servicios:** TCP/IP · SSH · Netplan · systemd
 - 🌐 **Desarrollo web:** HTML · CSS · JavaScript · PHP
