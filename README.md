@@ -34,13 +34,5 @@
 - Docker y contenedores
 - Big Data y análisis de datos
 
----
 
-**🌿 Intereses**
-
-- 🤿 Aficionada al buceo y el mar
-- 🪸 Interesada en la biodiversidad marina y la naturaleza
-- 📚 Me gusta descubrir nuevas formas de conectar tecnología y conocimiento
-
----
 
