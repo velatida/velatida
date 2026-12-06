@@ -6,11 +6,11 @@
 
 **👩🏻‍💻 Sobre mí**
 
-- 🎓 Estudiante de Administración de Sistemas Informáticos en Red.
-- 🗄️ Especial interés en bases de datos, SQL y big data.
-- 🖥️ Conocimientos de administración de sistemas, desarrollo web y tecnologías de red.
-- 🚀 Desarrollando proyectos personales para ampliar mis conocimientos.
-- 🦈 Interesada en la tecnología y la naturaleza.
+- 🎓 Estudiante de Administración de Sistemas Informáticos en Red
+- 🗄️ Especial interés en Bases de datos, SQL y Big Data
+- 🖥️ Conocimientos de administración de sistemas y desarrollo web 
+- 🚀 Desarrollando proyectos personales para ampliar mis conocimientos
+- 🦈 Interesada en la tecnología y la naturaleza
 
 ---
 
