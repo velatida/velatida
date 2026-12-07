@@ -24,15 +24,3 @@
 - ⚙️ **Herramientas:** Visual Studio Code · Git · GitHub · Tableau
 - 🎨 **Diseño:** Canva
 
----
-
-**📚 Aprendiendo**
-
-- Administración de sistemas Linux
-- Gestión y optimización de bases de datos
-- Automatización mediante scripts Bash
-- Docker y contenedores
-- Big Data y análisis de datos
-
-
-
